@@ -3,7 +3,7 @@
   "gemini_api_key": "AQ.Ab8RN6IbZxjy9Ewouzu_6bad7wOg1qWJrjB0gUNcrjw__X-_rg",
   "gemini_modelo": "gemini-2.5-flash",
   "usuarios": {
-    "JAM-3697CDB3": {
+    "3": {
       "curso": "Electrónica Básica",
       "radar_automatico": false,
       "pausado": false,
