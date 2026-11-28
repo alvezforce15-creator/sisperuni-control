@@ -2,7 +2,7 @@
   "activo": true,
   "gemini_modelo": "gemini-2.5-flash",
   "usuarios": {
-    "JAM-3697CDB3": {
+    "PC-COMPAÑERO1": {
       "curso": "Electrónica Básica",
       "libros": [
         "ELE 04-26.pdf"
