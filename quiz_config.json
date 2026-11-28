@@ -5,7 +5,7 @@
     "JAM-3697CDB3": {
       "curso": "Electrónica Básica",
       "radar_automatico": false,
-      "pausado": false,
+      "pausado": true,
       "libros": [
         "ELE 04-26.pdf"
       ]
