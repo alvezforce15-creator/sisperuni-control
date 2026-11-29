@@ -1,7 +1,7 @@
 {
   "activo": true,
-  "gemini_api_key": "AQ.Ab8RN6Jfue0-hHORHH1I8Tr8XdjSM7pvMCPEA-ds4Z17Q3uF9w",
-  "gemini_modelo": "gemini-3.5-flash-lite",
+  "gemini_api_key": "",
+"gemini_modelo": "gemini-3.5-flash-lite",
   "usuarios": {
     "JAM-3697CDB3": {
       "curso": "Electrónica Básica",
