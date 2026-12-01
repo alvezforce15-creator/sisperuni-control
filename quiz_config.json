@@ -1,8 +1,10 @@
 {
   "activo": true,
-    "usuarios": {
+  "version_actual": "1.0.0",
+  "url_actualizacion": "https://github.com/alvezforce15-creator/sisperuni-control/releases/download/v1.0.0/AsistenteCuestionarios.zip",
+  "usuarios": {
     "JAM-3697CDB3": {
-      "curso": "Segurity",
+      "curso": "Security",
       "pausado": false,
       "libros": [
         "ELE 04-26.pdf"
