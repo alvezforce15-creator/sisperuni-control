@@ -10,7 +10,6 @@
     },
     "PC-COMPANERO2": {
       "curso": "Ordenanza 35-7",
-      "radar_automatico": true,
       "pausado": false,
       "libros": [
         "ordenanza_35_7.pdf"
@@ -18,7 +17,6 @@
     },
     "PC-COMPANERO3": {
       "curso": "Examen General (Solo IA)",
-      "radar_automatico": true,
       "pausado": false,
       "libros": []
     }
