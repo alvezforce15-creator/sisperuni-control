@@ -1,6 +1,6 @@
 {
   "activo": true,
-  "URL_ACCESO_JSON" = "PEGA_AQUI_TU_ENLACE_RAW_COMPLETO",
+  "URL_ACCESO_JSON" = "https://raw.githubusercontent.com/alvezforce15-creator/sisperuni-control/refs/heads/main/acceso_familiares.json",
   "exigir_equipo_autorizado": false,
   "exigir_nsa_autorizado": true,
   "mensaje_bloqueo": "Acceso denegado. Tu NSA o equipo no cuenta con autorización vigente para el módulo Familiares GRU11.",
