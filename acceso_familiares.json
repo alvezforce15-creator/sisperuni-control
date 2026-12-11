@@ -1,10 +1,11 @@
 {
   "activo": true,
+  "URL_ACCESO_JSON" = "PEGA_AQUI_TU_ENLACE_RAW_COMPLETO",
   "exigir_equipo_autorizado": false,
   "exigir_nsa_autorizado": true,
   "mensaje_bloqueo": "Acceso denegado. Tu NSA o equipo no cuenta con autorización vigente para el módulo Familiares GRU11.",
   "nsas_autorizados_global": [
-    "179672",
+    "179672"
     ""
   ],
   "usuarios_nsa": {
