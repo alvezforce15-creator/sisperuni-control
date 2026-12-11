@@ -21,13 +21,13 @@
     }
   },
   "equipos": {
-    "NOMBREPC-A1B2C3D4": {
+    "JAM-5D4ECEFD": {
       "nombre": "OPERADOR 01",
       "unidad": "TODAS",
       "activo": true,
       "expira": "2026-12-31",
       "nsas_autorizados": [
-        "178"
+        "179672"
       ]
     }
   }
