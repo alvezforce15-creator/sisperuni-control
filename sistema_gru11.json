@@ -3,19 +3,19 @@
   "exigir_nsa_autorizado": true,
   "mensaje_bloqueo": "El sistema está en mantenimiento temporal. Intenta más tarde.",
   "nsas_autorizados_global": [
-    "179672"
+    "1796"
   ],
   "usuarios": {
-    "JAM-3697CDB3": {
+    "JAM-": {
       "nombre": "Administrador",
       "unidad": "GRU11",
       "activo": true,
       "pausado": false,
       "vence": "2027-12-31",
       "nsas_autorizados": [
-        "179672"
+        "17"
       ],
-      "mensaje_bloqueo": ""
+      "mensaje_bloqueo": "NSA No Autorizado"
     },
     "PC-A1B2C3D4": {
       "nombre": "Usuario 2",
@@ -24,9 +24,9 @@
       "pausado": false,
       "vence": "2026-12-31",
       "nsas_autorizados": [
-        "610175"
+        "61"
       ],
-      "mensaje_bloqueo": "Tu acceso fue pausado. Coordina con el administrador."
+      "mensaje_bloqueo": "NSA No Autorizado"
     }
   }
 }
