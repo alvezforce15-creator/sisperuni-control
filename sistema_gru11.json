@@ -14,18 +14,18 @@
   },
   "mensaje_bloqueo": "El sistema está en mantenimiento temporal. Intenta más tarde.",
   "nsas_autorizados_global": [
-    "179672",
+    "",
     "612290"
   ],
   "usuarios": {
-    "JAM-3697CDB3": {
+    "JAM-": {
       "nombre": "Administrador",
       "unidad": "GRU11",
       "activo": true,
       "pausado": false,
       "vence": "2027-12-31",
       "nsas_autorizados": [
-        "179672"
+        "179"
       ],
       "mensaje_bloqueo": "NSA No Autorizado"
     },
