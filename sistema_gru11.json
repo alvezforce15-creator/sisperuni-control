@@ -3,7 +3,7 @@
   "exigir_nsa_autorizado": true,
   "mensaje_bloqueo": "El sistema está en mantenimiento temporal. Intenta más tarde.",
   "nsas_autorizados_global": [
-    "1796"
+    "179"
   ],
   "usuarios": {
     "JAM-3697CDB3": {
@@ -13,7 +13,7 @@
       "pausado": false,
       "vence": "2027-12-31",
       "nsas_autorizados": [
-        "17"
+        "179672"
       ],
       "mensaje_bloqueo": "NSA No Autorizado"
     },
