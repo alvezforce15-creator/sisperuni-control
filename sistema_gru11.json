@@ -28,6 +28,17 @@
         "612290"
       ],
       "mensaje_bloqueo": "NSA No Autorizado"
-    }
+    },
+    "DESKTOPF60SC-970FD4C4": {
+      "nombre": "PC2",
+      "unidad": "GRU11",
+      "activo": true,
+      "pausado": false,
+      "vence": "2027-12-30",
+      "nsas_autorizados": [
+        "179672"
+      ],
+      "mensaje_bloqueo": "NSA No Autorizado"
+    
   }
 }
