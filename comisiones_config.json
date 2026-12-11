@@ -3,7 +3,7 @@
   "mensaje_bloqueo": "Sistema desactivado temporalmente por el administrador.",
   "gemini_api_key": "",
   "usuarios": {
-    "JAM-3697CDB3": {
+    "JA": {
       "nombre": "Administrador",
       "activo": true,
       "pausado": false,
