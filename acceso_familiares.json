@@ -2,20 +2,20 @@
   "activo": true,
   "exigir_equipo_autorizado": false,
   "exigir_nsa_autorizado": true,
-  "mensaje_bloqueo": "Acceso denegado. Tu NSA o equipo no cuenta con autorización vigente para el módulo Familiares GRU11.",
+  "mensaje_bloqueo": "Acceso denegado. Tu NSA o equipo no cuenta con autorización vigente para el módulo Familiares SISPERUNI.",
   "nsas_autorizados_global": [
     "179672"
   ],
   "usuarios_nsa": {
-    "111111": {
-      "nombre": "ADMINISTRADOR GRU11",
-      "unidad": "GRU11",
+    "179672": {
+      "nombre": "ADMINISTRADOR",
+      "unidad": "TODAS",
       "activo": true,
       "expira": "2026-12-31"
     },
     "333333": {
-      "nombre": "OPERADOR TEMPORAL",
-      "unidad": "GRU11",
+      "nombre": "OPERADOR EJEMPLO",
+      "unidad": "TODAS",
       "activo": true,
       "expira": "2026-12-31"
     }
@@ -23,12 +23,11 @@
   "equipos": {
     "NOMBREPC-A1B2C3D4": {
       "nombre": "OPERADOR 01",
-      "unidad": "GRU11",
+      "unidad": "TODAS",
       "activo": true,
       "expira": "2026-12-31",
       "nsas_autorizados": [
-        "111111",
-        "444444"
+        "179672"
       ]
     }
   }
