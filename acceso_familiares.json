@@ -4,7 +4,7 @@
   "exigir_nsa_autorizado": true,
   "mensaje_bloqueo": "Acceso denegado. Tu NSA o equipo no cuenta con autorización vigente para el módulo Familiares SISPERUNI.",
   "nsas_autorizados_global": [
-    ""
+    "179672"
   ],
   "usuarios_nsa": {
     "179672": {
