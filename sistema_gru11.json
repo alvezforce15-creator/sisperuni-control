@@ -1,7 +1,7 @@
 {
   "activo": true,
   "exigir_nsa_autorizado": true,
-  "version_actual": "2.0",
+  "version_actual": "2.1",
   "url_actualizacion": "https://github.com/alvezforce15-creator/sisperuni-control/releases/latest/download/SISTEMA_SISPERUNI.exe",
   "notas_actualizacion": "Mejoras en Distribución PDF/Excel y acceso rápido.",
   "actualizacion_obligatoria": true,
