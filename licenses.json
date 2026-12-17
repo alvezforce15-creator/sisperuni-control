@@ -1,19 +1,14 @@
 {
+  "modo_acceso": "estricto",
   "update": {
-    "version": "2.7",
-    "url": ""
+    "version": "3.11",
+    "url": "PEGA_AQUI_TU_ENLACE_DE_MEDIAFIRE"
   },
   "licenses": [
     {
-      "pc_id": "9B9E59F9A0B8D496",
-      "usuario": "ALVEZ",
-      "vence": "18/12/2027",
-      "activa": true
-    },
-    {
-      "pc_id": "7D3A58708BCA3C48",
-      "usuario": "pachacutec",
-      "vence": "18/12/2027",
+      "pc_id": "ID_PC_DEL_USUARIO_AQUI",
+      "usuario": "NombreUsuario",
+      "vence": "31/12/2026",
       "activa": true
     }
   ]
