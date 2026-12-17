@@ -1,0 +1,14 @@
+{
+  "update": {
+    "version": "2.7",
+    "url": ""
+  },
+  "licenses": [
+    {
+      "pc_id": "PEGA_AQUI_EL_ID_PC",
+      "usuario": "Alvez",
+      "vence": "31/12/2027",
+      "activa": true
+    }
+  ]
+}
