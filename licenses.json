@@ -9,6 +9,14 @@
       "usuario": "ALVEZ",
       "vence": "18/12/2027",
       "activa": true
+    },
+  "licenses": [
+    {
+      "pc_id": "7D3A58708BCA3C48",
+      "usuario": "pachacutec",
+      "vence": "18/12/2027",
+      "activa": true
     }
+    
   ]
 }
