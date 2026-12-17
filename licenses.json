@@ -5,10 +5,10 @@
   },
   "licenses": [
     {
-      "pc_id": "9B9E59F9A0B8D496",
-      "usuario": "Alvez",
+      "pc_id": "9B9A0B8D496",
+      "usuario": "A",
       "vence": "17/12/2027",
-      "activa": true
+      "activa": false
     }
   ]
 }
