@@ -1,18 +1,25 @@
 {
   "modo_acceso": "estricto",
-"update": {
-    "version": "3.16",
-    "url": "https://github.com/alvezforce15-creator/sisperuni-control/releases/download/v3.16/ValkyriaMU_v3.16.zip"
+  "update": {
+    "activa": true,
+    "version": "3.20",
+    "url": "https://github.com/alvezforce15-creator/sisperuni-control/releases/download/v3.20/ValkyriaMU_v3.20.zip"
+  },
+  "offsets": {
+    "ptr_char": [
+      "0xC5081F8",
+      "0xC4C0418",
+      "0xC4C1B30"
+    ],
+    "ag_actual": "0x6C",
+    "ag_max": "0x6E",
+    "attack_speed": "0x8C",
+    "magic_speed": "0xA4",
+    "move_speed_factor": "0x61A6838"
   },
   "licenses": [
     {
-      "pc_id": "2F4A3A8E451003F3",
-      "usuario": "INDIRA1",
-      "vence": "18/01/2027",
-      "activa": true
-    },
-    {
-      "pc_id": "9B9E59F9A0B8D496",
+      "pc_id": "TU_PC_ID_AQUI",
       "usuario": "ALVEZ",
       "vence": "18/01/2027",
       "activa": true
