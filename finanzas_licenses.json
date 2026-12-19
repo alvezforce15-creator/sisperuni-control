@@ -1,22 +1,28 @@
 {
   "licencias": [
     {
-      "key": "ALVEZ-ADMIN",
+      "key": "FIN-AE2P-3KWR",
       "nombre": "Administrador",
       "activo": true,
       "vence": null
     },
     {
-      "key": "CLIENTE-001",
-      "nombre": "Juan Perez",
+      "key": "FIN-0001-AAAA",
+      "nombre": "Cliente 1",
       "activo": true,
       "vence": "2027-01-31"
     },
     {
-      "key": "CLIENTE-002",
-      "nombre": "Maria Lopez",
-      "activo": false,
-      "vence": "2026-12-31"
+      "key": "FIN-0002-BBBB",
+      "nombre": "Cliente 2",
+      "activo": true,
+      "vence": "2027-01-31"
+    },
+    {
+      "key": "FIN-0003-CCCC",
+      "nombre": "Cliente 3",
+      "activo": true,
+      "vence": "2027-01-31"
     }
   ]
 }
