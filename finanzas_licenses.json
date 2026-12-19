@@ -1,0 +1,22 @@
+{
+  "licencias": [
+    {
+      "key": "ALVEZ-ADMIN",
+      "nombre": "Administrador",
+      "activo": true,
+      "vence": null
+    },
+    {
+      "key": "CLIENTE-001",
+      "nombre": "Juan Perez",
+      "activo": true,
+      "vence": "2027-01-31"
+    },
+    {
+      "key": "CLIENTE-002",
+      "nombre": "Maria Lopez",
+      "activo": false,
+      "vence": "2026-12-31"
+    }
+  ]
+}
