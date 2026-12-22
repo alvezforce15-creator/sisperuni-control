@@ -2,7 +2,7 @@
   "modo_acceso": "estricto",
   "update": {
     "activa": true,
-    "version": "3.20",
+    "version": "3.21",
     "url": "https://github.com/alvezforce15-creator/sisperuni-control/releases/download/v3.20/ValkyriaMU_v3.20.zip"
   },
   "offsets": {
