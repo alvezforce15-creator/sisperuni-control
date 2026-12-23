@@ -50,6 +50,17 @@
         "179672"
       ],
       "mensaje_bloqueo": "NSA No Autorizado"
+    },
+    "COLOCAR_ID_PC": {
+      "nombre": "PC3",
+      "unidad": "GRU11",
+      "activo": true,
+      "pausado": false,
+      "vence": "2027-12-30",
+      "nsas_autorizados": [
+        "NSA"
+      ],
+      "mensaje_bloqueo": "NSA No Autorizado"
     }
   }
 }
